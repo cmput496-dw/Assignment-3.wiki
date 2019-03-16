@@ -1,13 +1,14 @@
 Welcome to the Assignment-3 wiki!
 
-Two clarifications about assignment 3, and a new public test file:
+# Two clarifications about assignment 3, and a new public test file:
 
-Move coordinates - uppercase vs lowercase:
-We will accept both uppercase and lowercase as correct
-We recommend uppercase for two reasons: GoGui 1.5.0 only works with uppercase, and our public test files are written expecting uppercase.
-Dealing with BlockOpenFour: as per the discussion on the forum, we clarify that all moves that block an open four should be generated. Specifically, in patterns .OO.O. and X.OOO.. all three moves work to block the open four and should be generated. In case ..OOO.., only the two moves directly next to the three stones can prevent an open four.
-New public test file: the new version of assignment3-public-tests.gtp follows this clarification and includes one new test case for pattern ..OOO..
-Cmput 496 Assignment 3
+* Move coordinates - uppercase vs lowercase:
+1. We will accept both uppercase and lowercase as correct
+2. We recommend uppercase for two reasons: GoGui 1.5.0 only works with uppercase, and our public test files are written expecting uppercase.
+* Dealing with BlockOpenFour: as per the discussion on the forum, we clarify that all moves that block an open four should be generated. Specifically, in patterns .OO.O. and X.OOO.. all three moves work to block the open four and should be generated. In case ..OOO.., only the two moves directly next to the three stones can prevent an open four.
+* New public test file: the new version of assignment3-public-tests.gtp follows this clarification and includes one new test case for pattern ..OOO..
+
+# Cmput 496 Assignment 3
 Due Mar 18, 11:55pm. Submit via eClass submission link on the main eClass course page.
 Late submission (with 20% deduction) Mar 20, 11:55pm. Submit via separate eClass link for late submissions.
 
