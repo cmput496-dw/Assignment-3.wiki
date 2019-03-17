@@ -46,6 +46,7 @@ OpenFour: if you have a move that creates an open four position of type .XXXX., 
 Examples of this scenario are: .X.XX. and .XXX..
 
 BlockOpenFour: play a move that prevents the opponent from getting an open four. For example, the situation ..OOO.. can be blocked by moves .XOOO.. or ..OOOX.
+
 Random: if none of the previous cases applies, then generate a move uniformly at random, as in part 1.
 All the examples above are given for X to play. However, your code should work for both players.
 
